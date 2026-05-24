@@ -3,3 +3,18 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* Gradient text for hero heading */
+.text-gradient-blue {
+  background: linear-gradient(135deg, #437eaf 0%, #286ca3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.85;
+}
+
+/* Navigation links styling */
+.nav-link {
+  @apply font-[500] text-xl text-black no-underline hover:text-blue-600 transition;
+  font-family: Inter;
+}
